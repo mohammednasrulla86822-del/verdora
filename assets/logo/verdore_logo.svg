@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Verdore logo — vector master.
+  Evergreen sprout rising from a seed-cradle, kissed by the ember gradient.
+  Author: Verdore. Palette: Evergreen & Ember.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <!-- Soft sage badge gradient -->
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CFE1C7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#CFE1C7" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Right-leaf ember gradient: evergreen base → terracotta → honey -->
+    <linearGradient id="ember" x1="20%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="55%" stop-color="#C75D3C"/>
+      <stop offset="100%" stop-color="#D99A2B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1) Soft circular badge -->
+  <circle cx="100" cy="100" r="100" fill="url(#badge)"/>
+
+  <!-- 2) Seed-cradle arc (the "soil") - drawn as a half-ellipse path -->
+  <path d="M 64 140 A 36 12 0 0 0 136 140 Z" fill="#1B4332"/>
+
+  <!-- 3) Central stem -->
+  <line x1="100" y1="132" x2="100" y2="90"
+        stroke="#1B4332" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- 4) Left leaf — solid evergreen teardrop -->
+  <path d="M 40 60 Q 50 98 99 96 Q 92 80 40 60 Z" fill="#1B4332"/>
+  <!-- Left vein -->
+  <line x1="40" y1="60" x2="99" y2="96"
+        stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"
+        opacity="0.18"/>
+
+  <!-- 5) Right leaf — ember-kissed teardrop, slightly taller -->
+  <path d="M 156 48 Q 152 90 101 92 Q 122 76 156 48 Z" fill="url(#ember)"/>
+  <!-- Right vein -->
+  <line x1="156" y1="48" x2="101" y2="92"
+        stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"
+        opacity="0.30"/>
+
+  <!-- 6) Ember dot — the spark at the tip -->
+  <circle cx="156" cy="48" r="5.5" fill="#D99A2B"/>
+</svg>

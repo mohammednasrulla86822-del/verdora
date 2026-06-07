@@ -1,0 +1,79 @@
+name: verdore
+description: "Verdore — Premium nature-commerce for Coimbatore."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^8.1.6
+  hydrated_bloc: ^9.1.5
+  bloc_concurrency: ^0.2.5
+  equatable: ^2.0.5
+
+  # DI & routing
+  get_it: ^7.7.0
+  go_router: ^14.6.2
+
+  # Network & cache
+  dio: ^5.7.0
+  dio_cache_interceptor: ^3.5.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
+
+  # Images & fonts
+  cached_network_image: ^3.4.1
+  google_fonts: ^6.2.1
+
+  # UI & motion
+  flutter_animate: ^4.5.2
+  animations: ^2.0.11
+  flutter_staggered_animations: ^1.1.1
+  confetti: ^0.8.0
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0
+  fl_chart: ^0.69.2
+  flutter_rating_bar: ^4.0.1
+  another_flushbar: ^1.12.30
+  dotted_border: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo/
+    - assets/icons/
+
+# Run:  dart run flutter_launcher_icons
+# Regenerates Android mipmap-* and iOS AppIcon.appiconset from the 1024 master.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/verdore_app_icon_1024.png"
+  remove_alpha_ios: true
+  background_color_ios: "#FBF8F2"
+  # Android adaptive icon — transparent foreground sprout over the cream
+  # background colour, so Android's circular/squircle masks read the brand.
+  adaptive_icon_background: "#FBF8F2"
+  adaptive_icon_foreground: "assets/logo/verdore_logo_1024.png"
+  min_sdk_android: 21
+  # Web favicon — picks up the 32 px badge-less glyph.
+  web:
+    generate: true
+    image_path: "assets/logo/verdore_app_icon_1024.png"
+    background_color: "#FBF8F2"
+    theme_color: "#1B4332"
